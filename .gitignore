@@ -7,9 +7,8 @@
 
 # misc
 .DS_Store
-.vscode
 yarn.lock
 npm-debug.log*
 
 #environment
-.env
+config.bat
